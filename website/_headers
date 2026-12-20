@@ -2,4 +2,4 @@
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: no-referrer
-  Content-Security-Policy: default-src 'self'; img-src 'self' https://carwash-hy79.onrender.com data:; connect-src 'self' https://carwash-hy79.onrender.com; style-src 'self'; script-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; img-src 'self' https://carwash-hy79.onrender.com https://*.r2.cloudflarestorage.com data:; connect-src 'self' https://carwash-hy79.onrender.com; style-src 'self'; script-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'
