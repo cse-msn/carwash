@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pune Car Wash – My Cleaning History</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1 id="biz">Pune Car Wash</h1><a id="wa-top" class="wa" href="#" rel="noopener" target="_blank">WhatsApp us</a></header>
+<main>
+  <section id="login">
+    <h2>View your cleaning history</h2>
+    <form id="login-form" autocomplete="off">
+      <label>Mobile number<input id="mobile" inputmode="numeric" maxlength="10" required placeholder="10-digit mobile"></label>
+      <label>Last 4 digits of your mobile number<input id="code" inputmode="numeric" maxlength="4" required placeholder="1234"></label>
+      <label id="veh-wrap" hidden>Vehicle number<input id="vehicle" maxlength="20" placeholder="MH12AB1234"></label>
+      <button type="submit">View</button>
+      <p id="login-err" class="err" role="alert"></p>
+    </form>
+  </section>
+  <section id="dash" hidden>
+    <div class="row"><h2 id="hello"></h2><button id="logout" class="link">Log out</button></div>
+    <p id="where" class="muted"></p>
+    <div class="card"><div class="muted">Outstanding balance</div><div id="bal" class="big"></div><div id="lastpay" class="muted"></div></div>
+    <div id="pkg" class="muted"></div>
+    <label>Vehicle<select id="veh"></select></label>
+    <h3>Cleaning history</h3>
+    <div id="hist"></div>
+    <button id="more" hidden>Load more</button>
+    <h3>Payments</h3>
+    <div id="pays"></div>
+    <p class="muted small">Photos are automatically deleted after 30 days. Cleaning and payment records are kept.</p>
+  </section>
+</main>
+<footer><a id="wa-bottom" class="wa big-wa" href="#" rel="noopener" target="_blank">Questions? Chat with us on WhatsApp</a></footer>
+<div id="viewer" hidden><img id="viewer-img" alt="Cleaning photo"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

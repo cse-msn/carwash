@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, InnerClasses, Signature
+-keep,includedescriptorclasses class com.carwash.employee.**$$serializer { *; }
+-keepclassmembers class com.carwash.employee.** { *** Companion; }
+-keepclasseswithmembers class com.carwash.employee.** { kotlinx.serialization.KSerializer serializer(...); }
+-dontwarn javax.annotation.**
