@@ -3,3 +3,7 @@ node_modules
 storage-data
 *.log
 .devdb
+.env
+.env.*
+!.env.example
+.neon
